@@ -1,0 +1,25 @@
+{
+  "run_id": "7d11eef8381d",
+  "schema_version": "2.0",
+  "agent": "nexus-7",
+  "suite_weights": {
+    "memory_recall": 0.2,
+    "multihop": 0.3,
+    "scalability": 0.15,
+    "learning_transfer": 0.15,
+    "composite": 0.2
+  },
+  "aggregate_scores": [
+    {
+      "baseline_id": "nexus-7",
+      "overall_score": 0.9201,
+      "suite_scores": {
+        "memory_recall": 1.0,
+        "multihop": 0.9938,
+        "scalability": 1.0,
+        "learning_transfer": 0.6667,
+        "composite": 0.86
+      }
+    }
+  ]
+}

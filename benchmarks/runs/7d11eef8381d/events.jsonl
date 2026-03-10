@@ -1,0 +1,22 @@
+{"event_type": "run_start", "message": "Starting benchmark run: nexus-7-benchmark", "timestamp": "2026-03-10T18:45:50.182715+00:00", "data": {"suites": ["memory_recall", "multihop", "scalability", "learning_transfer", "composite"], "adapter": "nexus-7"}}
+{"event_type": "suite_start", "message": "Running suite: memory_recall", "timestamp": "2026-03-10T18:45:50.183947+00:00"}
+{"event_type": "baseline_start", "message": "Running memory_recall x nexus-7", "timestamp": "2026-03-10T18:45:50.184008+00:00"}
+{"event_type": "baseline_end", "message": "Completed memory_recall x nexus-7", "timestamp": "2026-03-10T18:46:20.961505+00:00", "data": {"accuracy": 1.0, "exact_match": 1.0, "latency_p50_ms": 308.3850159891881, "total_queries": 70, "elapsed_s": 30.8}}
+{"event_type": "suite_end", "message": "Completed suite: memory_recall", "timestamp": "2026-03-10T18:46:20.961819+00:00", "data": {"completed": 1, "total": 5}}
+{"event_type": "suite_start", "message": "Running suite: multihop", "timestamp": "2026-03-10T18:46:20.962209+00:00"}
+{"event_type": "baseline_start", "message": "Running multihop x nexus-7", "timestamp": "2026-03-10T18:46:20.962253+00:00"}
+{"event_type": "baseline_end", "message": "Completed multihop x nexus-7", "timestamp": "2026-03-10T18:47:11.238372+00:00", "data": {"accuracy": 0.99375, "exact_match": 0.99375, "latency_p50_ms": 134.91296401480213, "total_queries": 160, "elapsed_s": 50.3}}
+{"event_type": "suite_end", "message": "Completed suite: multihop", "timestamp": "2026-03-10T18:47:11.238690+00:00", "data": {"completed": 2, "total": 5}}
+{"event_type": "suite_start", "message": "Running suite: scalability", "timestamp": "2026-03-10T18:47:11.239202+00:00"}
+{"event_type": "baseline_start", "message": "Running scalability x nexus-7", "timestamp": "2026-03-10T18:47:11.239249+00:00"}
+{"event_type": "baseline_end", "message": "Completed scalability x nexus-7", "timestamp": "2026-03-10T18:47:58.034668+00:00", "data": {"accuracy": 1.0, "exact_match": 1.0, "latency_p50_ms": 422.2272349870764, "total_queries": 110, "elapsed_s": 46.8}}
+{"event_type": "suite_end", "message": "Completed suite: scalability", "timestamp": "2026-03-10T18:47:58.034982+00:00", "data": {"completed": 3, "total": 5}}
+{"event_type": "suite_start", "message": "Running suite: learning_transfer", "timestamp": "2026-03-10T18:47:58.035544+00:00"}
+{"event_type": "baseline_start", "message": "Running learning_transfer x nexus-7", "timestamp": "2026-03-10T18:47:58.035594+00:00"}
+{"event_type": "baseline_end", "message": "Completed learning_transfer x nexus-7", "timestamp": "2026-03-10T18:47:58.857943+00:00", "data": {"accuracy": 0.6666666666666666, "exact_match": 0.6666666666666666, "latency_p50_ms": 259.2594299931079, "total_queries": 3, "elapsed_s": 0.8}}
+{"event_type": "suite_end", "message": "Completed suite: learning_transfer", "timestamp": "2026-03-10T18:47:58.858136+00:00", "data": {"completed": 4, "total": 5}}
+{"event_type": "suite_start", "message": "Running suite: composite", "timestamp": "2026-03-10T18:47:58.858641+00:00"}
+{"event_type": "baseline_start", "message": "Running composite x nexus-7", "timestamp": "2026-03-10T18:47:58.858692+00:00"}
+{"event_type": "baseline_end", "message": "Completed composite x nexus-7", "timestamp": "2026-03-10T18:48:06.917978+00:00", "data": {"accuracy": 0.86, "exact_match": 0.86, "latency_p50_ms": 261.23356499010697, "total_queries": 20, "elapsed_s": 8.1}}
+{"event_type": "suite_end", "message": "Completed suite: composite", "timestamp": "2026-03-10T18:48:06.918176+00:00", "data": {"completed": 5, "total": 5}}
+{"event_type": "run_end", "message": "Benchmark run completed", "timestamp": "2026-03-10T18:48:06.919365+00:00", "data": {"aggregate_scores": [{"baseline_id": "nexus-7", "overall_score": 0.9201, "suite_scores": {"memory_recall": 1.0, "multihop": 0.9938, "scalability": 1.0, "learning_transfer": 0.6667, "composite": 0.86}}]}}

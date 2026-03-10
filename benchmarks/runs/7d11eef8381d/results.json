@@ -1,0 +1,102 @@
+{
+  "run_id": "7d11eef8381d",
+  "created_at": "2026-03-10T18:45:50.182094+00:00",
+  "suite_results": [
+    {
+      "suite_id": "memory_recall",
+      "baseline_metrics": {
+        "nexus-7": {
+          "exact_match": 1.0,
+          "llm_match": 1.0,
+          "recall_at_k": {},
+          "hop_success_rate": {},
+          "latency_p50_ms": 308.3850159891881,
+          "latency_p95_ms": 381.908530020155,
+          "total_queries": 70,
+          "correct": 70
+        }
+      },
+      "weight": 0.2
+    },
+    {
+      "suite_id": "multihop",
+      "baseline_metrics": {
+        "nexus-7": {
+          "exact_match": 0.99375,
+          "llm_match": 0.99375,
+          "recall_at_k": {},
+          "hop_success_rate": {
+            "2": 1.0,
+            "3": 1.0,
+            "4": 1.0,
+            "5": 0.975
+          },
+          "latency_p50_ms": 134.91296401480213,
+          "latency_p95_ms": 191.61221099784598,
+          "total_queries": 160,
+          "correct": 159
+        }
+      },
+      "weight": 0.3
+    },
+    {
+      "suite_id": "scalability",
+      "baseline_metrics": {
+        "nexus-7": {
+          "exact_match": 1.0,
+          "llm_match": 0.990909090909091,
+          "recall_at_k": {
+            "10": 1.0,
+            "25": 1.0,
+            "50": 1.0,
+            "100": 1.0,
+            "200": 1.0,
+            "500": 1.0
+          },
+          "hop_success_rate": {},
+          "latency_p50_ms": 422.2272349870764,
+          "latency_p95_ms": 477.2619520081207,
+          "total_queries": 110,
+          "correct": 0
+        }
+      },
+      "weight": 0.15
+    },
+    {
+      "suite_id": "learning_transfer",
+      "baseline_metrics": {
+        "nexus-7": {
+          "exact_match": 0.6666666666666666,
+          "llm_match": 0.0,
+          "recall_at_k": {},
+          "hop_success_rate": {},
+          "latency_p50_ms": 259.2594299931079,
+          "latency_p95_ms": 319.07992297783494,
+          "total_queries": 3,
+          "correct": 2
+        }
+      },
+      "weight": 0.15
+    },
+    {
+      "suite_id": "composite",
+      "baseline_metrics": {
+        "nexus-7": {
+          "exact_match": 0.86,
+          "llm_match": 0.0,
+          "recall_at_k": {},
+          "hop_success_rate": {
+            "1": 0.8,
+            "2": 1.0,
+            "3": 1.0
+          },
+          "latency_p50_ms": 261.23356499010697,
+          "latency_p95_ms": 2559.107554028742,
+          "total_queries": 20,
+          "correct": 17
+        }
+      },
+      "weight": 0.2
+    }
+  ]
+}
